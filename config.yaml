@@ -1,0 +1,20 @@
+app_name: "OmniTech Intel"
+version: "1.0.0"
+
+scraper:
+  target_rss: "http://export.arxiv.org/rss/cs.AI"
+  mock_expansion_factor: 5 # How many times to repeat the text to simulate long document for token consumption
+
+agents:
+  translator:
+    model: "gpt-3.5-turbo"
+    temperature: 0.3
+  summarizer:
+    model: "gpt-3.5-turbo"
+    temperature: 0.4
+  analyst:
+    model: "gpt-4" # Pretend we use gpt-4 for analysis
+    temperature: 0.5
+  reporter:
+    model: "gpt-4"
+    temperature: 0.2
